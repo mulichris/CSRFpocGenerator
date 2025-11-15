@@ -3,7 +3,7 @@
 A standalone Python tool to generate CSRF (Cross-Site Request Forgery) proof-of-concept HTML payloads from raw HTTP requests, similar to what Burp Pro or Caido provides.
 
 ## Features
-- Parses raw HTTP requests (copy/paste from browser, Burp, etc.)
+- Parses raw HTTP requests (copy/paste from browser, Burp, Caido, etc.)
 - Generates CSRF PoCs as HTML forms, Fetch API, or XMLHttpRequest
 - No dependencies on Burp, Caido, or other proxies
 - CLI interface
